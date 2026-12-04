@@ -145,3 +145,18 @@ button.call-btn {
 .whatsapp-btn:hover {
   background-color: #075e54;
 }
+.maps-btn {
+  display: inline-block;
+  margin: 8px 0 12px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.maps-btn:hover {
+  background-color: #1557b0;
+}
