@@ -1,70 +1,132 @@
-
 body {
-    background-color: lightyellow;
-    font-family: Arial, sans-serif;
-    text-align: center;
+  background-color: lightyellow;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
 }
 
 h1 {
-    color: green;
-    font-size: 28px;
+  color: green;
+  font-size: 28px;
+  margin-top: 20px;
 }
 
 h2 {
-    color: darkgreen;
+  color: darkgreen;
 }
 
 p {
-    color: black;
-    font-size: 18px;
+  color: black;
+  font-size: 18px;
 }
-  
+
 .services {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    padding: 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 15px;
 }
 
 .card {
-    background-color: white;
-    padding: 15px;
-    border-radius: 12px;
-    border: 2px solid green;
-    text-align: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid green;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
 }
 
-.card h3 {
-    color: darkgreen;
+.card:active,
+.card:hover {
+  background-color: #e8f8e8;
+  transform: scale(0.98);
 }
 
 .card p {
-    font-size: 14px;
+  font-size: 14px;
+}
+
+.action-area {
+  margin: 15px 0;
+}
+
+.info-box {
+  background-color: #ffffff;
+  border: 2px solid darkgreen;
+  border-radius: 15px;
+  margin: 15px 20px;
+  padding: 16px 20px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box.hidden {
+  display: none;
+}
+
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-header h3 {
+  margin: 0;
+  color: darkgreen;
+  font-size: 19px;
+}
+
+.info-box p {
+  margin: 10px 0 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.close-btn {
+  background-color: #e0e0e0;
+  color: #333;
+  padding: 4px 10px;
+  font-size: 14px;
+  border-radius: 8px;
 }
 
 .shop-info {
-    background-color: white;
-    margin: 20px;
-    padding: 20px;
-    border-radius: 15px;
-    border: 2px solid green;
-    text-align: center;
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid green;
+  text-align: center;
 }
 
 .shop-info h2 {
-    color: green;
+  color: green;
 }
 
 .shop-info p {
-    font-size: 16px;
-    color: black;
+  font-size: 16px;
+  color: black;
+}
+
+.contact {
+  text-align: center;
+  margin-top: 25px;
 }
 
 button {
-    background-color: green;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 10px;
-    font-size: 18px;
+  background-color: green;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button.call-btn {
+  background-color: darkgreen;
+  padding: 15px 30px;
 }

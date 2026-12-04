@@ -1,69 +1,74 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sumalatha Fancy Centre</title>
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumalatha Fancy Centre</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Sumalatha Fancy Centre</h1>
-    <h2>Welcome to Our Shop!</h2>
-    
-<div class="services">
+  <h1>Sumalatha Fancy Centre</h1>
+  <h2>Welcome to Our Shop!</h2>
 
-    <div class="card">
-        <h3>🛒 Grocery</h3>
-        <p>Daily Needs</p>
+  <div class="services">
+    <div class="card" onclick="showServiceInfo('grocery')">
+      <h3>🛒 Grocery</h3>
+      <p>Daily Needs</p>
     </div>
 
-    <div class="card">
-        <h3>💍 Fancy Items</h3>
-        <p>Beautiful Accessories</p>
+    <div class="card" onclick="showServiceInfo('fancy')">
+      <h3>💍 Fancy Items</h3>
+      <p>Beautiful Accessories</p>
     </div>
 
-    <div class="card">
-        <h3>🥤 Cool Drinks</h3>
-        <p>Refreshments</p>
+    <div class="card" onclick="showServiceInfo('drinks')">
+      <h3>🥤 Cool Drinks</h3>
+      <p>Refreshments</p>
     </div>
 
-    <div class="card">
-        <h3>🏦 SBI Point</h3>
-        <p>Banking Services</p>
+    <div class="card" onclick="showServiceInfo('sbi')">
+      <h3>🏦 SBI Point</h3>
+      <p>Banking Services</p>
     </div>
 
-    <div class="card">
-        <h3>📱 Recharges</h3>
-        <p>Mobile Recharges</p>
+    <div class="card" onclick="showServiceInfo('recharges')">
+      <h3>📱 Recharges</h3>
+      <p>Mobile Recharges</p>
     </div>
 
-    <div class="card">
-        <h3>📚 Stationery</h3>
-        <p>School Supplies</p>
+    <div class="card" onclick="showServiceInfo('stationery')">
+      <h3>📚 Stationery</h3>
+      <p>School Supplies</p>
     </div>
+  </div>
 
-</div>
+  <div class="action-area">
+    <button type="button" onclick="toggleWelcomeBox()">Click Here</button>
+  </div>
 
-<button onclick="welcomeMessage()">
-    Click Here
-</button>
+  <div id="infoBox" class="info-box hidden">
+    <div class="info-header">
+      <h3 id="infoTitle">Welcome to Sumalatha Fancy Centre!</h3>
+      <button type="button" class="close-btn" onclick="closeInfoBox()">✕</button>
+    </div>
+    <p id="infoText">Select any category card above to view available items and services.</p>
+  </div>
 
-<script src="script.js"></script>
-
-</body>
-</html>
-
-<div class="shop-info">
-
+  <div class="shop-info">
     <h2>About Our Shop</h2>
-
-    <p>📍 Address: Main centre,Nuzendla,522660,Guntur district</p>
-
-    <p>📞 Contact: 7036340874,9985512267</p>
-
+    <p>📍 Address: Main centre, Nuzendla, 522660, Guntur district</p>
+    <p>📞 Contact: 7036340874, 9985512267</p>
     <p>🕒 Opening Hours: 8 AM - 10 PM</p>
-
     <h3>Thank You! Visit Again ❤️</h3>
 
-</div>
+    <div class="contact">
+      <h2>Contact Us</h2>
+      <a href="tel:7036340874">
+        <button type="button" class="call-btn">Call Our Shop</button>
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

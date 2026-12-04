@@ -1,4 +1,55 @@
+const serviceDetails = {
+  grocery: {
+    title: "🛒 Grocery - Daily Needs",
+    text: "Rice, pulses, cooking oils, spices, soaps, detergents, and all daily household essentials are available at fair prices."
+  },
+  fancy: {
+    title: "💍 Fancy Items - Beautiful Accessories",
+    text: "Bangles, hair clips, bindis, earrings, cosmetics, gift items, and festival accessories for all occasions."
+  },
+  drinks: {
+    title: "🥤 Cool Drinks - Refreshments",
+    text: "Chilled soft drinks, fruit juices, buttermilk, lassi, and packaged drinking water available all day."
+  },
+  sbi: {
+    title: "🏦 SBI Point - Banking Services",
+    text: "Cash deposit, cash withdrawal, balance enquiry, mini statement, and money transfer services available."
+  },
+  recharges: {
+    title: "📱 Recharges - Mobile & DTH",
+    text: "Instant prepaid mobile recharges, data packs, and DTH recharges for all networks."
+  },
+  stationery: {
+    title: "📚 Stationery - School & Office Supplies",
+    text: "Notebooks, pens, pencils, geometry boxes, chart papers, files, and exam essentials."
+  }
+};
 
-function welcomeMessage() {
-    alert("Welcome to Sumalatha Fancy Centre!");
+function showServiceInfo(key) {
+  const infoBox = document.getElementById("infoBox");
+  const infoTitle = document.getElementById("infoTitle");
+  const infoText = document.getElementById("infoText");
+
+  const item = serviceDetails[key];
+  if (!item) return;
+
+  infoTitle.textContent = item.title;
+  infoText.textContent = item.text;
+  infoBox.classList.remove("hidden");
+  infoBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function toggleWelcomeBox() {
+  const infoBox = document.getElementById("infoBox");
+  const infoTitle = document.getElementById("infoTitle");
+  const infoText = document.getElementById("infoText");
+
+  infoTitle.textContent = "🙏 Welcome to Sumalatha Fancy Centre!";
+  infoText.textContent = "We serve Nuzendla with quality groceries, fancy items, cool drinks, stationery, mobile recharges, and SBI banking services from 8 AM to 10 PM.";
+  infoBox.classList.remove("hidden");
+  infoBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function closeInfoBox() {
+  document.getElementById("infoBox").classList.add("hidden");
 }
