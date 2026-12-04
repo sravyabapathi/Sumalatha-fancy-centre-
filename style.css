@@ -168,3 +168,24 @@ button.call-btn {
 .second-call-btn:hover {
   background-color: #1b5e20;
 }
+.share-section {
+  margin-top: 14px;
+  margin-bottom: 14px;
+}
+
+.share-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #128c7e;
+  color: #ffffff;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.share-btn:hover {
+  background-color: #0b6b60;
+}
