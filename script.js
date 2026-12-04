@@ -62,4 +62,10 @@ function toggleWelcomeBox() {
 function closeInfoBox() {
   document.getElementById("infoBox").classList.add("hidden");
 }
+function shareWebsite() {
+  const siteUrl = window.location.href;
+  const shareText = `Sumalatha Fancy Centre - Nuzendla\nGrocery, Fancy Items, Cool Drinks, SBI Point, Recharges & Stationery\nTimings: 8 AM - 10 PM\nWebsite: ${siteUrl}`;
+  const whatsappShareUrl = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
+  window.open(whatsappShareUrl, "_blank", "noopener,noreferrer");
+}
 

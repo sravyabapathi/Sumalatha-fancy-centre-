@@ -160,3 +160,11 @@ button.call-btn {
 .maps-btn:hover {
   background-color: #1557b0;
 }
+.second-call-btn {
+  margin-top: 8px;
+  background-color: #2e7d32;
+}
+
+.second-call-btn:hover {
+  background-color: #1b5e20;
+}
