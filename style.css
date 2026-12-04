@@ -189,3 +189,37 @@ button.call-btn {
 .share-btn:hover {
   background-color: #0b6b60;
 }
+.lang-bar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 16px 0;
+}
+
+.lang-btn {
+  background-color: #ffffff;
+  color: darkgreen;
+  border: 2px solid darkgreen;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.lang-btn.active {
+  background-color: darkgreen;
+  color: #ffffff;
+}
+
+.subtitle {
+  margin-top: -8px;
+  color: #2e5d2e;
+  font-size: 16px;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  color: darkgreen;
+  font-size: 18px;
+}

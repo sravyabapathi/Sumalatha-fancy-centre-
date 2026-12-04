@@ -7,79 +7,84 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Sumalatha Fancy Centre</h1>
-  <p class="subtitle">సుమలత ఫ్యాన్సీ సెంటర్ — నూజండ్ల</p>
+  <div class="lang-bar">
+    <button type="button" id="btn-te" class="lang-btn active" onclick="setLanguage('te')">తెలుగు</button>
+    <button type="button" id="btn-en" class="lang-btn" onclick="setLanguage('en')">English</button>
+  </div>
+
+  <h1 id="shop-title">సుమలత ఫ్యాన్సీ సెంటర్</h1>
+  <p id="shop-subtitle" class="subtitle">మెయిన్ సెంటర్, నూజండ్ల — అన్నీ ఒకే చోట</p>
 
   <div class="services">
     <div class="card" onclick="showServiceInfo('grocery')">
-      <h3>🛒 Grocery / కిరాణా</h3>
-      <p>Daily Essentials / నిత్యావసరాలు</p>
+      <h3 id="cat-grocery-title">🛒 కిరాణా సామాగ్రి</h3>
+      <p id="cat-grocery-sub">నిత్యావసర సరుకులు</p>
     </div>
 
     <div class="card" onclick="showServiceInfo('fancy')">
-      <h3>✨ Fancy / ఫ్యాన్సీ</h3>
-      <p>Accessories & Gifts / ఫ్యాన్సీ & గిఫ్ట్స్</p>
+      <h3 id="cat-fancy-title">✨ ఫ్యాన్సీ వస్తువులు</h3>
+      <p id="cat-fancy-sub">బ్యాంగిల్స్, గిఫ్ట్స్ & అలంకరణ</p>
     </div>
 
     <div class="card" onclick="showServiceInfo('coolDrinks')">
-      <h3>🥤 Cool Drinks / కూల్ డ్రింక్స్</h3>
-      <p>Refreshments / చల్లని పానీయాలు</p>
+      <h3 id="cat-drinks-title">🥤 కూల్ డ్రింక్స్</h3>
+      <p id="cat-drinks-sub">శీతల పానీయాలు & ఐస్ క్రీమ్స్</p>
     </div>
 
     <div class="card" onclick="showServiceInfo('sbiPoint')">
-      <h3>🏦 SBI Point / SBI పాయింట్</h3>
-      <p>Banking Services / బ్యాంకింగ్ సేవలు</p>
+      <h3 id="cat-sbi-title">🏦 SBI పాయింట్</h3>
+      <p id="cat-sbi-sub">నగదు విత్‌డ్రా & బ్యాంకింగ్</p>
     </div>
 
     <div class="card" onclick="showServiceInfo('recharges')">
-      <h3>📱 Recharges / రీఛార్జ్‌లు</h3>
-      <p>Mobile Recharges / మొబైల్ రీఛార్జ్‌లు</p>
+      <h3 id="cat-recharge-title">📱 రీఛార్జ్‌లు</h3>
+      <p id="cat-recharge-sub">మొబైల్ & DTH రీఛార్జ్‌లు</p>
     </div>
 
     <div class="card" onclick="showServiceInfo('stationery')">
-      <h3>📚 Stationery / స్టేషనరీ</h3>
-      <p>School Supplies / స్కూల్ వస్తువులు</p>
+      <h3 id="cat-stationery-title">📚 స్టేషనరీ</h3>
+      <p id="cat-stationery-sub">బుక్స్, పెన్నులు & స్కూల్ ఐటమ్స్</p>
     </div>
   </div>
 
   <div class="action-area">
-    <button type="button" onclick="toggleWelcomeBox()">Click Here / వివరాలు చూడండి</button>
+    <button type="button" id="welcome-btn" onclick="toggleWelcomeBox()">షాప్ వివరాలు చూడండి</button>
     <div id="infoBox" class="info-box hidden">
       <div class="info-header">
-        <h3 id="infoTitle">Welcome to Sumalatha Fancy Centre!</h3>
+        <h3 id="infoTitle">సుమలత ఫ్యాన్సీ సెంటర్‌కు స్వాగతం!</h3>
         <button type="button" class="close-btn" onclick="closeInfoBox()">✕</button>
       </div>
-      <p id="infoText">Select any category card above to view available services. / సేవల వివరాల కోసం పైన ఏదైనా కార్డ్ నొక్కండి.</p>
+      <p id="infoText">వివరాల కోసం పైన ఏదైనా కేటగిరీ కార్డ్ నొక్కండి.</p>
       <a id="whatsappLink" class="whatsapp-btn" href="https://wa.me/917036340874?text=Hello%20Sumalatha%20Fancy%20Centre%2C%20Nuzendla" target="_blank" rel="noopener noreferrer">
-        💬 Enquire on WhatsApp / వాట్సాప్‌లో అడగండి
+        💬 వాట్సాప్‌లో అడగండి
       </a>
     </div>
   </div>
 
   <div class="shop-info">
-    <h2>About Our Shop / మా దుకాణం వివరాలు</h2>
-    <p>📍 <strong>Address / చిరునామా:</strong> Main centre, Nuzendla, 522660, Guntur district (మెయిన్ సెంటర్, నూజండ్ల)</p>
-    <a class="maps-btn" href="https://maps.google.com/?q=Nuzendla,522660" target="_blank" rel="noopener noreferrer">
-      🗺️ Get Directions on Google Maps / దారి చూడండి
+    <h2 id="about-heading">మా దుకాణం వివరాలు</h2>
+    <p id="address-text">📍 <strong>చిరునామా:</strong> మెయిన్ సెంటర్, నూజండ్ల, 522660, గుంటూరు జిల్లా</p>
+    <a id="maps-btn" class="maps-btn" href="https://maps.google.com/?q=Nuzendla,522660" target="_blank" rel="noopener noreferrer">
+      🗺️ Google Maps లో దారి చూడండి
     </a>
-    <p>📞 <strong>Contact / ఫోన్:</strong> 7036340874, 9985512267</p>
-    <p>🕒 <strong>Opening Hours / సమయం:</strong> 8 AM – 10 PM (ఉదయం 8 నుండి రాత్రి 10 వరకు)</p>
-    <h3>Thank You! Visit Again ❤️ / ధన్యవాదాలు! మళ్లీ రండి</h3>
+    <p id="phone-text">📞 <strong>ఫోన్ నంబర్లు:</strong> 7036340874, 9985512267</p>
+    <p id="hours-text">🕒 <strong>సమయం:</strong> ఉదయం 8:00 నుండి రాత్రి 10:00 వరకు</p>
+    <h3 id="thanks-text">ధన్యవాదాలు! మళ్లీ రండి ❤️</h3>
   </div>
 
   <div class="contact">
     <div class="share-section">
-      <a class="share-btn" href="https://wa.me/?text=%E0%B0%B8%E0%B1%81%E0%B0%AE%E0%B0%B2%E0%B0%A4%20%E0%B0%AB%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%A8%E0%B1%8D%E0%B0%B8%E0%B1%80%20%E0%B0%B8%E0%B1%86%E0%B0%82%E0%B0%9F%E0%B0%B0%E0%B1%8D%20-%20%E0%B0%A8%E0%B1%82%E0%B0%9C%E0%B0%82%E0%B0%A1%E0%B1%8D%E0%B0%B2%0A%E0%B0%95%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%A3%E0%B0%BE%2C%20%E0%B0%AB%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%A8%E0%B1%8D%E0%B0%B8%E0%B1%80%2C%20%E0%B0%95%E0%B1%82%E0%B0%B2%E0%B1%8D%20%E0%B0%A1%E0%B1%8D%E0%B0%B0%E0%B0%BF%E0%B0%82%E0%B0%95%E0%B1%8D%E0%B0%B8%2C%20SBI%20%E0%B0%AA%E0%B0%BE%E0%B0%AF%E0%B0%BF%E0%B0%82%E0%B0%9F%E0%B1%8D%2C%20%E0%B0%B0%E0%B1%80%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%9C%E0%B1%8D%E2%80%8C%E0%B0%B2%20%26%20%E0%B0%B8%E0%B1%8D%E0%B0%9F%E0%B1%87%E0%B0%B7%E0%B0%A8%E0%B0%B0%E0%B1%80%0A%E0%B0%B8%E0%B0%AE%E0%B0%AF%E0%B0%82%3A%208%20AM%20-%2010%20PM%0A%E0%B0%B5%E0%B1%86%E0%B0%AC%E0%B1%8D%E2%80%B0%E0%B0%B8%E0%B1%88%E0%B0%9F%E0%B1%8D%3A%20https%3A%2F%2Fsravayabapathi.github.io%2FSumalatha-fancy-centre-%2F" target="_blank" rel="noopener noreferrer">
-        📤 Share on WhatsApp / వాట్సాప్‌లో షేర్ చేయండి
+      <a id="share-btn" class="share-btn" href="https://wa.me/?text=%E0%B0%B8%E0%B1%81%E0%B0%AE%E0%B0%B2%E0%B0%A4%20%E0%B0%AB%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%A8%E0%B1%8D%E0%B0%B8%E0%B1%80%20%E0%B0%B8%E0%B1%86%E0%B0%82%E0%B0%9F%E0%B0%B0%E0%B1%8D%20-%20%E0%B0%A8%E0%B1%82%E0%B0%9C%E0%B0%82%E0%B0%A1%E0%B1%8D%E0%B0%B2%0A%E0%B0%B5%E0%B1%86%E0%B0%AC%E0%B1%8D%E2%80%B0%E0%B0%B8%E0%B1%88%E0%B0%9F%E0%B1%8D%3A%20https%3A%2F%2Fsravayabapathi.github.io%2FSumalatha-fancy-centre-%2F" target="_blank" rel="noopener noreferrer">
+        📤 వాట్సాప్‌లో షేర్ చేయండి
       </a>
     </div>
 
-    <h2>Contact Us / మమ్మల్ని సంప్రదించండి</h2>
+    <h2 id="contact-heading">మమ్మల్ని సంప్రదించండి</h2>
     <a href="tel:7036340874">
-      <button type="button" class="call-btn">📞 Call 7036340874 / కాల్ చేయండి</button>
+      <button type="button" id="call-btn-1" class="call-btn">📞 కాల్ చేయండి: 7036340874</button>
     </a>
     <a href="tel:9985512267">
-      <button type="button" class="call-btn second-call-btn">📞 Call 9985512267 / కాల్ చేయండి</button>
+      <button type="button" id="call-btn-2" class="call-btn second-call-btn">📞 కాల్ చేయండి: 9985512267</button>
     </a>
   </div>
 
