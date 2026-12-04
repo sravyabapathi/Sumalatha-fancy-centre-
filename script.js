@@ -25,6 +25,13 @@ const serviceDetails = {
   }
 };
 
+function updateWhatsAppLink(messageText) {
+  const waLink = document.getElementById("whatsappLink");
+  if (!waLink) return;
+  const encodedMsg = encodeURIComponent(messageText);
+  waLink.href = `https://wa.me/917036340874?text=${encodedMsg}`;
+}
+
 function showServiceInfo(key) {
   const infoBox = document.getElementById("infoBox");
   const infoTitle = document.getElementById("infoTitle");
@@ -35,6 +42,7 @@ function showServiceInfo(key) {
 
   infoTitle.textContent = item.title;
   infoText.textContent = item.text;
+  updateWhatsAppLink(`Hello Sumalatha Fancy Centre, I want details about ${item.title}.`);
   infoBox.classList.remove("hidden");
   infoBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
@@ -46,6 +54,7 @@ function toggleWelcomeBox() {
 
   infoTitle.textContent = "🙏 Welcome to Sumalatha Fancy Centre!";
   infoText.textContent = "We serve Nuzendla with quality groceries, fancy items, cool drinks, stationery, mobile recharges, and SBI banking services from 8 AM to 10 PM.";
+  updateWhatsAppLink("Hello Sumalatha Fancy Centre, I would like to know more about your shop services.");
   infoBox.classList.remove("hidden");
   infoBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
@@ -53,3 +62,4 @@ function toggleWelcomeBox() {
 function closeInfoBox() {
   document.getElementById("infoBox").classList.add("hidden");
 }
+
